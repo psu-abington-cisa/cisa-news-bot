@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-11-27",
+  "breaches-and-incidents": "2026-11-28",
   "ctf-announcements": "2026-W48",
-  "cve-alerts": "2026-11-27",
-  "hacktuality": "2026-11-27"
+  "cve-alerts": "2026-11-28",
+  "hacktuality": "2026-11-28"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/japan-education-ministry-cyberattack",
@@ -176,6 +176,13 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=130936",
+  "https://databreaches.net/?p=130934",
+  "https://databreaches.net/?p=130932",
+  "https://databreaches.net/?p=130923",
+  "https://databreaches.net/?p=130925",
+  "https://databreaches.net/?p=130927",
+  "https://databreaches.net/?p=130919",
   "https://databreaches.net/?p=130915",
   "https://databreaches.net/?p=130912",
   "https://databreaches.net/?p=130902",
@@ -592,6 +599,7 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
   "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
   "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
   "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
@@ -1053,6 +1061,8 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+  "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
   "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
   "https://www.bleepingcomputer.com/news/security/new-boston-scientific-data-breach-exposes-personal-medical-info/",
   "https://www.bleepingcomputer.com/news/security/unpatched-cacti-zero-day-with-public-poc-gives-remote-code-execution/",
