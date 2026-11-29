@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-11-28",
+  "breaches-and-incidents": "2026-11-29",
   "ctf-announcements": "2026-W48",
-  "cve-alerts": "2026-11-28",
-  "hacktuality": "2026-11-28"
+  "cve-alerts": "2026-11-29",
+  "hacktuality": "2026-11-29"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/japan-education-ministry-cyberattack",
@@ -1061,6 +1061,8 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+  "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
   "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
   "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
   "https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/",
@@ -1446,7 +1448,9 @@
   "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
   "https://www.darkreading.com/cyber-risk/bot-world-just-living",
   "https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide",
+  "https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years",
   "https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing",
+  "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
   "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
   "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
   "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
