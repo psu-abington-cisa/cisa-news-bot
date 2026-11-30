@@ -1,11 +1,16 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-11-29",
-  "ctf-announcements": "2026-W48",
-  "cve-alerts": "2026-11-29",
-  "hacktuality": "2026-11-29"
+  "breaches-and-incidents": "2026-11-30",
+  "ctf-announcements": "2026-W49",
+  "cve-alerts": "2026-11-30",
+  "hacktuality": "2026-11-30"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/google-allows-search-history-users-opt-out-ai-training",
+  "https://therecord.media/ghana-cyberattack-financial-system",
+  "https://therecord.media/cyberattack-college-board-ai",
+  "https://therecord.media/kazakhstan-bilimclass-second-breach",
+  "https://therecord.media/russia-post-cyberattack-sentencing",
   "https://therecord.media/japan-education-ministry-cyberattack",
   "https://therecord.media/sap-germany-cyberattack-github",
   "https://therecord.media/france-afp-hit-by-cyberattack",
@@ -176,6 +181,14 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=130958",
+  "https://databreaches.net/?p=130951",
+  "https://databreaches.net/?p=130949",
+  "https://databreaches.net/?p=130953",
+  "https://databreaches.net/?p=130944",
+  "https://databreaches.net/?p=130946",
+  "https://databreaches.net/?p=130940",
+  "https://databreaches.net/?p=130942",
   "https://databreaches.net/?p=130936",
   "https://databreaches.net/?p=130934",
   "https://databreaches.net/?p=130932",
@@ -379,6 +392,8 @@
   "https://databreaches.net/?p=129941"
  ],
  "ctf-announcements|https://ctftime.org/event/list/upcoming/rss/": [
+  "https://ctftime.org/event/3518",
+  "https://ctftime.org/event/3480",
   "https://ctftime.org/event/3512",
   "https://ctftime.org/event/3509",
   "https://ctftime.org/event/3502",
@@ -434,6 +449,8 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-125160",
+  "CVE-2026-61500",
   "CVE-2026-120705",
   "CVE-2026-129243",
   "CVE-2026-136716",
@@ -599,6 +616,15 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+  "https://thehackernews.com/2026/11/greedyrat-botnet-turns-hijacked-android.html",
+  "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+  "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+  "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+  "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+  "https://thehackernews.com/2026/11/critical-rubygems-flaw-could-have-let.html",
+  "https://thehackernews.com/2026/11/android-malware-targets-182-banks-and.html",
+  "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
   "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
   "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
   "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
@@ -1061,6 +1087,16 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+  "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+  "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+  "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+  "https://www.bleepingcomputer.com/news/security/insurance-provider-pacific-blue-cross-investigates-cyberattack/",
+  "https://www.bleepingcomputer.com/news/security/ai-powered-react2keys-campaign-steals-secrets-from-400-organizations/",
+  "https://www.bleepingcomputer.com/news/security/com-group-leader-gets-145-years-for-blackmailing-young-girls/",
+  "https://www.bleepingcomputer.com/news/security/runescape-devs-warn-players-to-change-their-passwords-after-breach/",
+  "https://www.bleepingcomputer.com/news/security/easydns-data-breach-exposes-customer-personal-info-aws-keys/",
   "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
   "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
   "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
@@ -1442,8 +1478,12 @@
   "https://www.bleepingcomputer.com/news/security/yandex-confirms-service-outage-as-users-lose-access-to-cloud-files/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+  "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+  "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
+  "https://www.darkreading.com/cloud-security/open-source-secure-ai-workloads-kubecon-2026",
+  "https://www.darkreading.com/application-security/trojanpony-ai-coding-tools-malware-400-repos",
   "https://www.darkreading.com/cyber-risk/matters-india-cybersecurity-pre-series-ai-data-risks",
-  "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
   "https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers",
   "https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments",
   "https://www.darkreading.com/cyber-risk/bot-world-just-living",
@@ -1453,6 +1493,7 @@
   "https://www.darkreading.com/vulnerabilities-threats/chasing-holy-grail-hacking",
   "https://www.darkreading.com/cyber-risk/satellites-ground-level-cybersecurity-problem",
   "https://www.darkreading.com/perimeter/webworm-slithers-customized-softether-vpn",
+  "https://www.darkreading.com/vulnerabilities-threats/god-mode-flaws-wreak-border-control-havoc",
   "https://www.darkreading.com/cybersecurity-operations/how-southeastern-university-handle-data",
   "https://www.darkreading.com/ics-ot-security/industrial-serial-gateways-broadcast-insecure",
   "https://www.darkreading.com/endpoint-security/crowdstrike-ai-security-push-zscaler-deal",
