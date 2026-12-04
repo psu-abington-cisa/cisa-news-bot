@@ -1,11 +1,16 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-03",
+  "breaches-and-incidents": "2026-12-04",
   "ctf-announcements": "2026-W49",
-  "cve-alerts": "2026-12-03",
-  "hacktuality": "2026-12-03"
+  "cve-alerts": "2026-12-04",
+  "hacktuality": "2026-12-04"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/doordash-data-breach-used-ai-tools",
+  "https://therecord.media/texas-cyberattack-environmental-outage",
+  "https://therecord.media/polish-national-public-health-institute-cyber-disruption",
+  "https://therecord.media/cryptography-google-chrome-security",
+  "https://therecord.media/china-hackers-russia-belarus",
   "https://therecord.media/ransomware-united-kingdom-ban",
   "https://therecord.media/flock-safety-cameras-layoffs",
   "https://therecord.media/spyware-pegasus-poland-israel",
@@ -186,6 +191,16 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131052",
+  "https://databreaches.net/?p=131048",
+  "https://databreaches.net/?p=131046",
+  "https://databreaches.net/?p=131041",
+  "https://databreaches.net/?p=131043",
+  "https://databreaches.net/?p=131037",
+  "https://databreaches.net/?p=131034",
+  "https://databreaches.net/?p=131005",
+  "https://databreaches.net/?p=131031",
+  "https://databreaches.net/?p=131029",
   "https://databreaches.net/?p=131024",
   "https://databreaches.net/?p=131020",
   "https://databreaches.net/?p=130551",
@@ -464,6 +479,7 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-87887",
   "CVE-2026-125160",
   "CVE-2026-61500",
   "CVE-2026-120705",
@@ -631,6 +647,20 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+  "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
+  "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
+  "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
+  "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+  "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
+  "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
+  "https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html",
+  "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
+  "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
+  "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
+  "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
+  "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+  "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
   "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
   "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
   "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
@@ -1129,6 +1159,20 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/",
+  "https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/",
+  "https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/",
+  "https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/",
+  "https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/",
+  "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+  "https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/",
+  "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+  "https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/",
+  "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+  "https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/",
+  "https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/",
+  "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+  "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
   "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
   "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/",
@@ -1535,6 +1579,14 @@
   "https://www.bleepingcomputer.com/news/security/yandex-confirms-service-outage-as-users-lose-access-to-cloud-files/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
+  "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
+  "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
+  "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
+  "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
+  "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
+  "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
+  "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
   "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
   "https://www.darkreading.com/cyber-risk/hugging-face-kills-3500-pages-fake-game-cheats",
   "https://www.darkreading.com/vulnerabilities-threats/fast-but-noisy-cyberstrikeai-attack-isp",
