@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-05",
+  "breaches-and-incidents": "2026-12-06",
   "ctf-announcements": "2026-W49",
-  "cve-alerts": "2026-12-05",
-  "hacktuality": "2026-12-05"
+  "cve-alerts": "2026-12-06",
+  "hacktuality": "2026-12-06"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
@@ -193,6 +193,13 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131129",
+  "https://databreaches.net/?p=131127",
+  "https://databreaches.net/?p=131121",
+  "https://databreaches.net/?p=131123",
+  "https://databreaches.net/?p=131125",
+  "https://databreaches.net/?p=131057",
+  "https://databreaches.net/?p=131092",
   "https://databreaches.net/?p=131066",
   "https://databreaches.net/?p=131063",
   "https://databreaches.net/?p=131059",
@@ -656,6 +663,8 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
+  "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
   "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
   "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
   "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
@@ -1172,6 +1181,8 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
+  "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
   "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
   "https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/",
   "https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/",
@@ -1598,6 +1609,8 @@
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
   "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
+  "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
+  "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
   "https://www.darkreading.com/cyber-risk/november-outages-resilience-wake-up-call",
   "https://www.darkreading.com/vulnerabilities-threats/who-is-accountable-ai-agents-running-your-network",
   "https://www.darkreading.com/cybersecurity-operations/us-post-quantum-encryption-warning-ai-cracks-armor",
