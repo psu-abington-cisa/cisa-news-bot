@@ -1,11 +1,14 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-06",
-  "ctf-announcements": "2026-W49",
-  "cve-alerts": "2026-12-06",
-  "hacktuality": "2026-12-06"
+  "breaches-and-incidents": "2026-12-07",
+  "ctf-announcements": "2026-W50",
+  "cve-alerts": "2026-12-07",
+  "hacktuality": "2026-12-07"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/greece-tax-portal-myaade-disruption",
+  "https://therecord.media/reddit-online-safety-uk-fine",
+  "https://therecord.media/lg-energy-cyberattack-factories",
   "https://therecord.media/american-bar-extended-website-outage-ai-attacks",
   "https://therecord.media/artificial-intelligence-doj-regulation",
   "https://therecord.media/doordash-data-breach-used-ai-tools",
@@ -193,6 +196,11 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131146",
+  "https://databreaches.net/?p=131139",
+  "https://databreaches.net/?p=131135",
+  "https://databreaches.net/?p=131133",
+  "https://databreaches.net/?p=131131",
   "https://databreaches.net/?p=131129",
   "https://databreaches.net/?p=131127",
   "https://databreaches.net/?p=131121",
@@ -435,6 +443,8 @@
   "https://databreaches.net/?p=129941"
  ],
  "ctf-announcements|https://ctftime.org/event/list/upcoming/rss/": [
+  "https://ctftime.org/event/3498",
+  "https://ctftime.org/event/3532",
   "https://ctftime.org/event/3518",
   "https://ctftime.org/event/3480",
   "https://ctftime.org/event/3512",
@@ -663,6 +673,12 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+  "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+  "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+  "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+  "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
+  "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
   "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html",
   "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
   "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
@@ -1156,8 +1172,7 @@
   "https://thehackernews.com/2026/10/monstercloud-owner-accused-of-billing.html",
   "https://thehackernews.com/2026/10/tensorlake-npm-package-compromised-to.html",
   "https://thehackernews.com/2026/10/attackers-hijack-gh-sl-and-as.html",
-  "https://thehackernews.com/2026/10/eight-malicious-npm-packages-downloaded.html",
-  "https://thehackernews.com/2026/10/sonicwall-patches-cvss-100-pre.html"
+  "https://thehackernews.com/2026/10/eight-malicious-npm-packages-downloaded.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74306",
@@ -1181,6 +1196,17 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
+  "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
+  "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+  "https://www.bleepingcomputer.com/news/security/nrg-energy-discloses-data-breach-exposing-customer-information/",
+  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-actively-exploited-microsoft-azure-vulnerability/",
+  "https://www.bleepingcomputer.com/news/security/microsoft-warns-of-exchange-server-zero-day-exploited-in-attacks/",
+  "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
+  "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+  "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
+  "https://www.bleepingcomputer.com/news/security/fbi-urges-automated-defenses-against-ai-powered-cyberattacks/",
+  "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
   "https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/",
   "https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/",
   "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
@@ -1608,6 +1634,7 @@
   "https://www.bleepingcomputer.com/news/security/yandex-confirms-service-outage-as-users-lose-access-to-cloud-files/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
   "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
   "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
   "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
