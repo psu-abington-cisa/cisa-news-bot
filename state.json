@@ -1,11 +1,16 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-07",
+  "breaches-and-incidents": "2026-12-08",
   "ctf-announcements": "2026-W50",
-  "cve-alerts": "2026-12-07",
-  "hacktuality": "2026-12-07"
+  "cve-alerts": "2026-12-08",
+  "hacktuality": "2026-12-08"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/agco-agriculture-company-ptx-hacked",
+  "https://therecord.media/california-lawmakers-push-ai-safety-legislation",
+  "https://therecord.media/south-africa-port-operator-declares-force-majeure-cyberattack",
+  "https://therecord.media/nyc-pension-fund-says-vendor-incident-exposed-data",
+  "https://therecord.media/munich-re-cyber-insurance-offline",
   "https://therecord.media/greece-tax-portal-myaade-disruption",
   "https://therecord.media/reddit-online-safety-uk-fine",
   "https://therecord.media/lg-energy-cyberattack-factories",
@@ -502,6 +507,7 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-145693",
   "CVE-2026-139934",
   "CVE-2026-80325",
   "CVE-2026-80326",
@@ -673,6 +679,14 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+  "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+  "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
+  "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
+  "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
+  "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
+  "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+  "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
   "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
   "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
   "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
@@ -1164,15 +1178,7 @@
   "https://thehackernews.com/2026/10/fbi-says-china-linked-hackers-ran.html",
   "https://thehackernews.com/2026/10/threatsday-ransomware-affiliate.html",
   "https://thehackernews.com/2026/10/japan-sees-sharp-rise-in-web-data-leaks.html",
-  "https://thehackernews.com/2026/10/uac-0099-targets-ukrainian-government.html",
-  "https://thehackernews.com/2026/10/artex-ai-pentesting-tool-used-in-data.html",
-  "https://thehackernews.com/2026/10/wazza-phishkit-targets-banking.html",
-  "https://thehackernews.com/2026/10/16-malicious-firefox-extensions-pose-as.html",
-  "https://thehackernews.com/2026/10/us-offers-up-to-10-million-for-tips-on.html",
-  "https://thehackernews.com/2026/10/monstercloud-owner-accused-of-billing.html",
-  "https://thehackernews.com/2026/10/tensorlake-npm-package-compromised-to.html",
-  "https://thehackernews.com/2026/10/attackers-hijack-gh-sl-and-as.html",
-  "https://thehackernews.com/2026/10/eight-malicious-npm-packages-downloaded.html"
+  "https://thehackernews.com/2026/10/uac-0099-targets-ukrainian-government.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74306",
@@ -1196,6 +1202,17 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/nestl-investigates-cyberattack-claimed-by-two-hacking-groups/",
+  "https://www.bleepingcomputer.com/news/security/when-there-is-no-patch-five-layers-an-msp-needs-against-zero-day-attacks/",
+  "https://www.bleepingcomputer.com/news/security/cisa-orders-feds-to-mitigate-exploited-exchange-flaw-by-thursday/",
+  "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
+  "https://www.bleepingcomputer.com/news/security/woolworths-shuts-down-website-online-shopping-after-new-breach/",
+  "https://www.bleepingcomputer.com/news/security/fortra-revokes-all-cobalt-strike-license-keys-after-cyberattack/",
+  "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+  "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+  "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+  "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
   "https://www.bleepingcomputer.com/news/security/grand-theft-access-how-gta-vi-became-a-lure-in-a-cybercrime-ecosystem/",
   "https://www.bleepingcomputer.com/news/security/doordash-hack-allegedly-exposed-274-million-email-addresses/",
   "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
@@ -1634,6 +1651,10 @@
   "https://www.bleepingcomputer.com/news/security/yandex-confirms-service-outage-as-users-lose-access-to-cloud-files/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
+  "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+  "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
+  "https://www.darkreading.com/cybersecurity-operations/access-reviews-are-compliance-theater-what-reduces-risk",
   "https://www.darkreading.com/vulnerabilities-threats/attackers-critical-microsoft-exchange-zero-day",
   "https://www.darkreading.com/ics-ot-security/millions-plcs-risk-40-codesys-bugs",
   "https://www.darkreading.com/cyber-risk/how-frontier-models-change-everything-nothing-about-cybersecurity",
