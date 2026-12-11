@@ -1,11 +1,14 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-10",
+  "breaches-and-incidents": "2026-12-11",
   "ctf-announcements": "2026-W50",
-  "cve-alerts": "2026-12-10",
-  "hacktuality": "2026-12-10"
+  "cve-alerts": "2026-12-11",
+  "hacktuality": "2026-12-11"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/key-cyber-nominees-clear-senate-panel",
+  "https://therecord.media/runa-britain-gift-card-cyberattacks",
+  "https://therecord.media/cyberattack-hits-czech-interior-ministry",
   "https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand",
   "https://therecord.media/national-cyber-director-trump",
   "https://therecord.media/raskin-demands-answers-from-fbi-patel-over-data-breaches",
@@ -211,6 +214,8 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131223",
+  "https://databreaches.net/?p=131185",
   "https://databreaches.net/?p=131199",
   "https://databreaches.net/?p=131197",
   "https://databreaches.net/?p=131195",
@@ -715,6 +720,15 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
+  "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
+  "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
+  "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+  "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+  "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+  "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
+  "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
+  "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
   "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
   "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
   "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
@@ -1205,18 +1219,10 @@
   "https://thehackernews.com/2026/10/microsoft-patches-record-1413-flaws.html",
   "https://thehackernews.com/2026/10/openai-employee-arrested-for-allegedly.html",
   "https://thehackernews.com/2026/10/anthropic-warns-small-ai-models-could.html",
-  "https://thehackernews.com/2026/10/docker-fixes-critical-two-year-old-hub.html",
-  "https://thehackernews.com/2026/10/attacker-chains-three-ivanti-connect.html",
-  "https://thehackernews.com/2026/10/sap-discloses-critical-cvss-10-flaw-in.html",
-  "https://thehackernews.com/2026/10/github-tightens-npm-publishing-after.html",
-  "https://thehackernews.com/2026/10/xandr-fined-record-86-million-for.html",
-  "https://thehackernews.com/2026/10/webinar-how-to-stop-ai-driven-privilege.html",
-  "https://thehackernews.com/2026/10/lg-smart-tvs-vulnerable-to-pre-auth.html",
-  "https://thehackernews.com/2026/10/product-walkthrough-bitdefender-ai.html",
-  "https://thehackernews.com/2026/10/attackers-heat-french-supermarket.html",
-  "https://thehackernews.com/2026/10/two-critical-marklogic-flaws-could-give.html"
+  "https://thehackernews.com/2026/10/docker-fixes-critical-two-year-old-hub.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
+  "https://krebsonsecurity.com/?p=74753",
   "https://krebsonsecurity.com/?p=74762",
   "https://krebsonsecurity.com/?p=74306",
   "https://krebsonsecurity.com/?p=74696",
@@ -1239,6 +1245,11 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+  "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+  "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
+  "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breach-us-cyber-command-target-pentagon/",
   "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/",
   "https://www.bleepingcomputer.com/news/security/new-palo-alto-networks-pan-os-flaw-actively-targeted-in-attacks/",
   "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
