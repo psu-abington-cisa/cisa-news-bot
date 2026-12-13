@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-12",
+  "breaches-and-incidents": "2026-12-13",
   "ctf-announcements": "2026-W50",
-  "cve-alerts": "2026-12-12",
-  "hacktuality": "2026-12-12"
+  "cve-alerts": "2026-12-13",
+  "hacktuality": "2026-12-13"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
@@ -219,6 +219,7 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131275",
   "https://databreaches.net/?p=131259",
   "https://databreaches.net/?p=131254",
   "https://databreaches.net/?p=131251",
@@ -733,6 +734,7 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
   "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
   "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
   "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
@@ -1231,8 +1233,7 @@
   "https://thehackernews.com/2026/10/how-to-run-deepfake-readiness-drill.html",
   "https://thehackernews.com/2026/10/researchers-used-public-openai-model-to.html",
   "https://thehackernews.com/2026/10/hirudo-android-trojan-uses-patched.html",
-  "https://thehackernews.com/2026/10/an-ai-agent-found-critical-otp-bypass.html",
-  "https://thehackernews.com/2026/10/ai-found-linux-kernel-flaw-gives-local.html"
+  "https://thehackernews.com/2026/10/an-ai-agent-found-critical-otp-bypass.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74753",
