@@ -1,11 +1,16 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-11",
+  "breaches-and-incidents": "2026-12-12",
   "ctf-announcements": "2026-W50",
-  "cve-alerts": "2026-12-11",
-  "hacktuality": "2026-12-11"
+  "cve-alerts": "2026-12-12",
+  "hacktuality": "2026-12-12"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/cisa-failed-to-test-cyber-tools-deployed-to-100-federal-agencies",
+  "https://therecord.media/principal-investments-cyberattack-disruption-for-customers",
+  "https://therecord.media/nasem-report-rejects-idea-cyber-force",
+  "https://therecord.media/dept-of-labor-coordinating-with-states-unemployment-incident",
+  "https://therecord.media/passport-systems-breached-hacked-researcher-eaton-zveare",
   "https://therecord.media/key-cyber-nominees-clear-senate-panel",
   "https://therecord.media/runa-britain-gift-card-cyberattacks",
   "https://therecord.media/cyberattack-hits-czech-interior-ministry",
@@ -214,6 +219,13 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131259",
+  "https://databreaches.net/?p=131254",
+  "https://databreaches.net/?p=131251",
+  "https://databreaches.net/?p=131244",
+  "https://databreaches.net/?p=131249",
+  "https://databreaches.net/?p=131240",
+  "https://databreaches.net/?p=131070",
   "https://databreaches.net/?p=131223",
   "https://databreaches.net/?p=131185",
   "https://databreaches.net/?p=131199",
@@ -538,6 +550,7 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-140097",
   "CVE-2026-136858",
   "CVE-2026-147577",
   "CVE-2026-0342",
@@ -720,6 +733,11 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+  "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+  "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+  "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
   "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
   "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
   "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
@@ -1214,12 +1232,7 @@
   "https://thehackernews.com/2026/10/researchers-used-public-openai-model-to.html",
   "https://thehackernews.com/2026/10/hirudo-android-trojan-uses-patched.html",
   "https://thehackernews.com/2026/10/an-ai-agent-found-critical-otp-bypass.html",
-  "https://thehackernews.com/2026/10/ai-found-linux-kernel-flaw-gives-local.html",
-  "https://thehackernews.com/2026/10/four-byte-write-and-timing-bug-let.html",
-  "https://thehackernews.com/2026/10/microsoft-patches-record-1413-flaws.html",
-  "https://thehackernews.com/2026/10/openai-employee-arrested-for-allegedly.html",
-  "https://thehackernews.com/2026/10/anthropic-warns-small-ai-models-could.html",
-  "https://thehackernews.com/2026/10/docker-fixes-critical-two-year-old-hub.html"
+  "https://thehackernews.com/2026/10/ai-found-linux-kernel-flaw-gives-local.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74753",
@@ -1245,6 +1258,15 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+  "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+  "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+  "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
+  "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
+  "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
+  "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
+  "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+  "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
   "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
   "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
   "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
@@ -1729,6 +1751,9 @@
   "https://www.bleepingcomputer.com/news/security/yandex-confirms-service-outage-as-users-lose-access-to-cloud-files/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
+  "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+  "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
   "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
   "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
   "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
