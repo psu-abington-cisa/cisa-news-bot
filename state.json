@@ -1,11 +1,13 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-14",
+  "breaches-and-incidents": "2026-12-15",
   "ctf-announcements": "2026-W51",
-  "cve-alerts": "2026-12-14",
-  "hacktuality": "2026-12-14"
+  "cve-alerts": "2026-12-15",
+  "hacktuality": "2026-12-15"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/radnet-radiology-company-reports-cyberattacks",
+  "https://therecord.media/ukraine-sbu-operation-against-scam-centers",
   "https://therecord.media/ransomware-kazu-morocco-arrest",
   "https://therecord.media/akira-ransomware-takedown",
   "https://therecord.media/moscow-film-school-suspens-instructor-hack-sexual-harassment",
@@ -224,6 +226,15 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131347",
+  "https://databreaches.net/?p=131340",
+  "https://databreaches.net/?p=131338",
+  "https://databreaches.net/?p=131336",
+  "https://databreaches.net/?p=131344",
+  "https://databreaches.net/?p=131342",
+  "https://databreaches.net/?p=131334",
+  "https://databreaches.net/?p=131331",
+  "https://databreaches.net/?p=131329",
   "https://databreaches.net/?p=131325",
   "https://databreaches.net/?p=131321",
   "https://databreaches.net/?p=131318",
@@ -748,6 +759,12 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/apple-ios-273-brings-back-icloud.html",
+  "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
+  "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
+  "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
+  "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+  "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
   "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
   "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
   "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
@@ -1241,13 +1258,7 @@
   "https://thehackernews.com/2026/10/help-tds-linked-to-hotejka-as-20000.html",
   "https://thehackernews.com/2026/10/nginx-fixes-5-flaws-including-possible.html",
   "https://thehackernews.com/2026/10/nextjs-ships-out-of-band-patch-for-two.html",
-  "https://thehackernews.com/2026/10/drupal-patches-critical-core-rce-flaw.html",
-  "https://thehackernews.com/2026/10/fake-ai-attacks-spread-across-us.html",
-  "https://thehackernews.com/2026/10/palo-alto-networks-patches-pan-os.html",
-  "https://thehackernews.com/2026/10/why-ai-confidence-is-not-validation.html",
-  "https://thehackernews.com/2026/10/india-mandates-registered-caller-name.html",
-  "https://thehackernews.com/2026/10/ghostaction-compromises-about-1900.html",
-  "https://thehackernews.com/2026/10/langflows-critical-authenticated-rce.html"
+  "https://thehackernews.com/2026/10/drupal-patches-critical-core-rce-flaw.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74753",
@@ -1273,6 +1284,14 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/hostile-harbor-phishing-kit-hijacks-microsoft-365-accounts-in-seconds/",
+  "https://www.bleepingcomputer.com/news/security/trend-micro-discloses-data-breach-after-nemesiis-attacks/",
+  "https://www.bleepingcomputer.com/news/security/cloud-security-credentials-can-be-rotated-but-trust-cant/",
+  "https://www.bleepingcomputer.com/news/security/woolworths-reports-180-million-sales-loss-after-cyberattacks/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/",
+  "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-out-of-band-hotpatch-to-fix-windows-startup-issues/",
+  "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
   "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
   "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
   "https://www.bleepingcomputer.com/news/security/critical-python-fastcore-flaw-unpatched-5-months-after-disclosure/",
@@ -1764,15 +1783,7 @@
   "https://www.bleepingcomputer.com/news/security/ghostscript-flaw-lets-hackers-hijack-servers-via-pdf-uploads/",
   "https://www.bleepingcomputer.com/news/security/anthropic-warns-self-replicating-ai-could-spread-to-your-smart-devices/",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-october-2026-patch-tuesday-fixes-1-411-flaws-3-zero-days/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5126657-extended-security-update/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-11-24h2-home-and-pro-reached-end-of-support/",
-  "https://www.bleepingcomputer.com/news/security/uk-housing-ombudsman-service-investigates-security-incident/",
-  "https://www.bleepingcomputer.com/news/microsoft/windows-11-kb5127648-and-kb5126653-cumulative-updates-released/",
-  "https://www.bleepingcomputer.com/news/security/tfg-london-cyberattack-disrupts-systems-at-hobbs-and-whistles-retailers/",
-  "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-connect-secure-zero-day-exploited-in-attacks/",
-  "https://www.bleepingcomputer.com/news/security/docker-hub-flaw-let-attackers-impersonate-users-tamper-with-images/",
-  "https://www.bleepingcomputer.com/news/security/the-mfa-gaps-attackers-are-still-exploiting/",
-  "https://www.bleepingcomputer.com/news/security/sap-warns-of-maximum-severity-oauth2-ssrf-security-flaw/"
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-windows-10-kb5126657-extended-security-update/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
   "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
