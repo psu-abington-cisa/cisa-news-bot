@@ -1,11 +1,16 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-17",
+  "breaches-and-incidents": "2026-12-18",
   "ctf-announcements": "2026-W51",
-  "cve-alerts": "2026-12-17",
-  "hacktuality": "2026-12-17"
+  "cve-alerts": "2026-12-18",
+  "hacktuality": "2026-12-18"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
+  "https://therecord.media/crypto-thefts-hit-record-ten-billion",
+  "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
+  "https://therecord.media/spyware-maker-candiru-developed-zero-click-exploit-targeting-wechat",
+  "https://therecord.media/canada-alberta-cyberattack-data",
   "https://therecord.media/house-votes-to-extend-powerful-surveillance-law-but-faces-obstacles-senate",
   "https://therecord.media/google-ai-overview-ftc",
   "https://therecord.media/belarus-silver-fox-china-malware",
@@ -236,6 +241,9 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131408",
+  "https://databreaches.net/?p=131411",
+  "https://databreaches.net/?p=131406",
   "https://databreaches.net/?p=131397",
   "https://databreaches.net/?p=131395",
   "https://databreaches.net/?p=131399",
@@ -600,6 +608,9 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-151754",
+  "CVE-2026-154269",
+  "CVE-2026-133146",
   "CVE-2022-32793",
   "CVE-2022-26771",
   "CVE-2024-3157",
@@ -807,6 +818,18 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+  "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+  "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+  "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+  "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+  "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+  "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+  "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+  "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+  "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+  "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
   "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
   "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
   "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
@@ -1294,19 +1317,7 @@
   "https://thehackernews.com/2026/10/cisa-orders-federal-agencies-to-patch.html",
   "https://thehackernews.com/2026/10/hackers-hid-vasilek-backdoor-in-vmware.html",
   "https://thehackernews.com/2026/10/eight-emudhra-ca-keys-compromised.html",
-  "https://thehackernews.com/2026/10/critical-fortisiem-flaw-gets-public.html",
-  "https://thehackernews.com/2026/10/qilin-and-inc-ransomware-groups-exploit.html",
-  "https://thehackernews.com/2026/10/hackers-use-autonomous-ai-agents-to.html",
-  "https://thehackernews.com/2026/10/pegasus-spyware-infection-confirmed-on.html",
-  "https://thehackernews.com/2026/10/whatsapp-hid-instructions-in-help-pages.html",
-  "https://thehackernews.com/2026/10/what-security-teams-can-do-to-tame-wild.html",
-  "https://thehackernews.com/2026/10/go-issues-emergency-update-blocking.html",
-  "https://thehackernews.com/2026/10/russian-apt28-breaches-nato-naval.html",
-  "https://thehackernews.com/2026/10/connectwise-resets-credentials-as-cloud.html",
-  "https://thehackernews.com/2026/10/hackers-hijack-five-ovhcloud-cli.html",
-  "https://thehackernews.com/2026/10/clickfix-attackers-exploit-siemens.html",
-  "https://thehackernews.com/2026/10/ex-openai-engineer-detained-in-spy.html",
-  "https://thehackernews.com/2026/10/romulus-clickfix-platform-tricks-users.html"
+  "https://thehackernews.com/2026/10/critical-fortisiem-flaw-gets-public.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74668",
@@ -1333,6 +1344,15 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
+  "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
+  "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
+  "https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/",
+  "https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/",
+  "https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/",
+  "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+  "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+  "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
   "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
   "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
   "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
@@ -1823,18 +1843,11 @@
   "https://www.bleepingcomputer.com/news/security/f5-releases-out-of-band-patches-for-critical-nginx-vulnerabilities/",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-bug-that-hid-copilot-buttons-in-classic-outlook/",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-october-windows-server-updates-cause-exchange-issues/",
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-siteguard-waf-flaw-to-run-commands-as-system-root/",
-  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-365-tenants-via-connectwise-supply-chain-attack/",
-  "https://www.bleepingcomputer.com/news/security/drupal-patches-critical-rce-flaws-warns-exploits-may-emerge-soon/",
-  "https://www.bleepingcomputer.com/news/security/critical-blockstrap-flaw-lets-hackers-run-code-on-magento-servers/",
-  "https://www.bleepingcomputer.com/news/security/zero-click-attacks-used-targeted-ads-to-deliver-candiru-spyware/",
-  "https://www.bleepingcomputer.com/news/security/employees-using-personal-chatgpt-at-work-heres-what-it-admins-need-to-do/",
-  "https://www.bleepingcomputer.com/news/security/burger-king-japan-data-breach-exposes-11-million-customer-records/",
-  "https://www.bleepingcomputer.com/news/microsoft/kb5127648-windows-security-update-may-break-smart-app-control/",
-  "https://www.bleepingcomputer.com/news/security/bae-systems-cyberattack-disrupts-us-federal-court-operations/",
-  "https://www.bleepingcomputer.com/news/security/beyondtrust-patches-zero-day-exploited-in-attacks-since-august/"
+  "https://www.bleepingcomputer.com/news/security/hackers-exploit-siteguard-waf-flaw-to-run-commands-as-system-root/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+  "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
   "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
   "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
   "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
