@@ -1,11 +1,15 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-18",
+  "breaches-and-incidents": "2026-12-19",
   "ctf-announcements": "2026-W51",
-  "cve-alerts": "2026-12-18",
-  "hacktuality": "2026-12-18"
+  "cve-alerts": "2026-12-19",
+  "hacktuality": "2026-12-19"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/italy-social-media-ban-children",
+  "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+  "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
+  "https://therecord.media/fbi-warns-of-fake-cita-lab-company-operating-as-north-korean-front",
   "https://therecord.media/british-brands-report-wave-of-christmas-breaches",
   "https://therecord.media/crypto-thefts-hit-record-ten-billion",
   "https://therecord.media/russian-hacker-artem-revenskii-sentenced",
@@ -241,6 +245,13 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131437",
+  "https://databreaches.net/?p=131438",
+  "https://databreaches.net/?p=131440",
+  "https://databreaches.net/?p=131439",
+  "https://databreaches.net/?p=131423",
+  "https://databreaches.net/?p=131425",
+  "https://databreaches.net/?p=131419",
   "https://databreaches.net/?p=131408",
   "https://databreaches.net/?p=131411",
   "https://databreaches.net/?p=131406",
@@ -608,6 +619,16 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-152070",
+  "CVE-2026-152079",
+  "CVE-2026-146888",
+  "CVE-2026-146879",
+  "CVE-2026-146868",
+  "CVE-2026-146859",
+  "CVE-2026-146857",
+  "CVE-2026-155117",
+  "CVE-2026-155111",
+  "CVE-2026-155112",
   "CVE-2026-151754",
   "CVE-2026-154269",
   "CVE-2026-133146",
@@ -648,8 +669,6 @@
   "CVE-2026-131530",
   "CVE-2026-145693",
   "CVE-2026-139934",
-  "CVE-2026-80325",
-  "CVE-2026-80326",
   "CVE-2026-87887",
   "CVE-2026-125160",
   "CVE-2026-61500",
@@ -700,6 +719,8 @@
   "CVE-2026-97229",
   "CVE-2026-76418",
   "CVE-2026-41709",
+  "CVE-2026-80325",
+  "CVE-2026-80326",
   "CVE-2026-46300",
   "CVE-2026-48356",
   "CVE-2026-111497",
@@ -818,6 +839,11 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+  "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+  "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
   "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
   "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
   "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
@@ -1312,12 +1338,7 @@
   "https://thehackernews.com/2026/10/attackers-hijacked-over-300-tor-exit.html",
   "https://thehackernews.com/2026/10/php2shell-two-unpatched-critical-php.html",
   "https://thehackernews.com/2026/10/attackers-abuse-updraftcentral-keys-to.html",
-  "https://thehackernews.com/2026/10/us-orders-deepseek-removed-from-federal.html",
-  "https://thehackernews.com/2026/10/state-bank-of-india-confirms-data-leak.html",
-  "https://thehackernews.com/2026/10/cisa-orders-federal-agencies-to-patch.html",
-  "https://thehackernews.com/2026/10/hackers-hid-vasilek-backdoor-in-vmware.html",
-  "https://thehackernews.com/2026/10/eight-emudhra-ca-keys-compromised.html",
-  "https://thehackernews.com/2026/10/critical-fortisiem-flaw-gets-public.html"
+  "https://thehackernews.com/2026/10/us-orders-deepseek-removed-from-federal.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74668",
@@ -1344,6 +1365,11 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+  "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
+  "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
+  "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
+  "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
   "https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/",
   "https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/",
   "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
@@ -1838,14 +1864,14 @@
   "https://www.bleepingcomputer.com/news/security/hackers-hijack-aomei-update-servers-to-secretly-spread-malware/",
   "https://www.bleepingcomputer.com/news/security/bullhorn-takes-staffing-platform-offline-to-contain-cyberattack/",
   "https://www.bleepingcomputer.com/news/security/opencode-hack-exposes-api-keys-amid-ai-distillation-attacks/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-game-app-crashes-caused-by-windows-kb5124010-preview-update/",
-  "https://www.bleepingcomputer.com/news/security/inside-the-underground-market-for-know-your-client-services/",
-  "https://www.bleepingcomputer.com/news/security/f5-releases-out-of-band-patches-for-critical-nginx-vulnerabilities/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-bug-that-hid-copilot-buttons-in-classic-outlook/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-october-windows-server-updates-cause-exchange-issues/",
-  "https://www.bleepingcomputer.com/news/security/hackers-exploit-siteguard-waf-flaw-to-run-commands-as-system-root/"
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-game-app-crashes-caused-by-windows-kb5124010-preview-update/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+  "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
+  "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+  "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
   "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
   "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
   "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
