@@ -1,11 +1,16 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-20",
-  "ctf-announcements": "2026-W51",
-  "cve-alerts": "2026-12-20",
-  "hacktuality": "2026-12-20"
+  "breaches-and-incidents": "2026-12-21",
+  "ctf-announcements": "2026-W52",
+  "cve-alerts": "2026-12-21",
+  "hacktuality": "2026-12-21"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/quest-cyberattack-data-sec",
+  "https://therecord.media/libya-telecommunications-ltt-cyberattack-websites-disrupted",
+  "https://therecord.media/eurostar-cyberattack-europe-trains",
+  "https://therecord.media/senate-approves-fisa-renewal-sending-it-to-trump",
+  "https://therecord.media/cyber-czar-nominee-in-jeopardy-as-congress-adjourns",
   "https://therecord.media/italy-social-media-ban-children",
   "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
   "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions",
@@ -245,6 +250,9 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131469",
+  "https://databreaches.net/?p=131461",
+  "https://databreaches.net/?p=131454",
   "https://databreaches.net/?p=131450",
   "https://databreaches.net/?p=131448",
   "https://databreaches.net/?p=131446",
@@ -561,6 +569,8 @@
   "https://databreaches.net/?p=129941"
  ],
  "ctf-announcements|https://ctftime.org/event/list/upcoming/rss/": [
+  "https://ctftime.org/event/3540",
+  "https://ctftime.org/event/3429",
   "https://ctftime.org/event/3523",
   "https://ctftime.org/event/3520",
   "https://ctftime.org/event/3498",
@@ -842,6 +852,12 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+  "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+  "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html",
+  "https://thehackernews.com/2026/12/investment-scam-spreads-android-rooting.html",
+  "https://thehackernews.com/2026/12/your-post-quantum-migration-needs-five.html",
+  "https://thehackernews.com/2026/12/fbi-exposes-north-korea-linked-fake.html",
   "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
   "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
   "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
@@ -1335,13 +1351,7 @@
   "https://thehackernews.com/2026/10/php-issues-emergency-patches-for-two.html",
   "https://thehackernews.com/2026/10/google-chrome-adds-clickfix-warnings-to.html",
   "https://thehackernews.com/2026/10/china-aligned-bronze-sandcastle-abuses.html",
-  "https://thehackernews.com/2026/10/generative-ai-is-erasing-behavioral.html",
-  "https://thehackernews.com/2026/10/php2shell-what-actually-protects-you.html",
-  "https://thehackernews.com/2026/10/the-harness-is-hard-part-of-agentic.html",
-  "https://thehackernews.com/2026/10/attackers-hijacked-over-300-tor-exit.html",
-  "https://thehackernews.com/2026/10/php2shell-two-unpatched-critical-php.html",
-  "https://thehackernews.com/2026/10/attackers-abuse-updraftcentral-keys-to.html",
-  "https://thehackernews.com/2026/10/us-orders-deepseek-removed-from-federal.html"
+  "https://thehackernews.com/2026/10/generative-ai-is-erasing-behavioral.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74668",
@@ -1368,6 +1378,12 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+  "https://www.bleepingcomputer.com/news/security/coinbase-data-breach-exposes-customer-kyc-verification-information/",
+  "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+  "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+  "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/",
+  "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
   "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
   "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
   "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
@@ -1861,16 +1877,16 @@
   "https://www.bleepingcomputer.com/news/security/dhs-bans-deepseek-products-across-us-federal-civilian-agencies/",
   "https://www.bleepingcomputer.com/news/security/cjis-v61-compliance-5-practical-priorities-for-agencies/",
   "https://www.bleepingcomputer.com/news/security/hacker-gets-8-years-for-stealing-33-million-from-taxpayers/",
-  "https://www.bleepingcomputer.com/news/microsoft/windows-server-2025-gets-support-for-quick-machine-recovery/",
-  "https://www.bleepingcomputer.com/news/security/ovhcloud-cli-releases-backdoored-on-github-to-steal-developer-secrets/",
-  "https://www.bleepingcomputer.com/news/security/ahold-delhaize-cyberattack-affects-services-across-us-and-europe/",
-  "https://www.bleepingcomputer.com/news/security/revolut-outage-disrupts-online-banking-operations-worldwide/",
-  "https://www.bleepingcomputer.com/news/security/nikkei-discloses-third-data-breach-in-a-month-18m-records-exposed/",
-  "https://www.bleepingcomputer.com/news/security/wordpress-seo-plugin-rank-math-compromised-to-backdoor-websites/",
-  "https://www.bleepingcomputer.com/news/security/hackers-hijack-aomei-update-servers-to-secretly-spread-malware/"
+  "https://www.bleepingcomputer.com/news/microsoft/windows-server-2025-gets-support-for-quick-machine-recovery/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/identity-access-management-security/how-selectquote-turned-compliance-better-access-control",
+  "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
+  "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
+  "https://www.darkreading.com/cybersecurity-operations/theresa-lanowitz-on-ai-driven-offensive-security-and-cyber-resilience",
+  "https://www.darkreading.com/cybersecurity-operations/rik-turner-on-ai-s-double-edged-impact-on-cybersecurity-and-2027-risks",
   "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+  "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
   "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
   "https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk",
   "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
