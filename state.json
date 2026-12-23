@@ -1,11 +1,12 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-22",
+  "breaches-and-incidents": "2026-12-23",
   "ctf-announcements": "2026-W52",
-  "cve-alerts": "2026-12-22",
-  "hacktuality": "2026-12-22"
+  "cve-alerts": "2026-12-23",
+  "hacktuality": "2026-12-23"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/guitar-center-says-credit-cards-stolen-data-breach",
   "https://therecord.media/ftc-sues-roblox-arguing-it-failed-to-protect-children",
   "https://therecord.media/uk-labor-party-data-breach",
   "https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development",
@@ -255,6 +256,14 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131502",
+  "https://databreaches.net/?p=131489",
+  "https://databreaches.net/?p=131499",
+  "https://databreaches.net/?p=131493",
+  "https://databreaches.net/?p=131491",
+  "https://databreaches.net/?p=131497",
+  "https://databreaches.net/?p=131495",
+  "https://databreaches.net/?p=131487",
   "https://databreaches.net/?p=131485",
   "https://databreaches.net/?p=131481",
   "https://databreaches.net/?p=131478",
@@ -642,6 +651,8 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-138442",
+  "CVE-2026-145459",
   "CVE-2026-152070",
   "CVE-2026-152079",
   "CVE-2026-146888",
@@ -862,6 +873,14 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+  "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+  "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+  "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+  "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+  "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+  "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+  "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
   "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
   "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
   "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
@@ -1353,15 +1372,7 @@
   "https://thehackernews.com/2026/10/russian-linked-hackers-used-new-mesh.html",
   "https://thehackernews.com/2026/10/critical-flaw-in-pythons-popular-pillow.html",
   "https://thehackernews.com/2026/10/researchers-demonstrate-node2shell-rce.html",
-  "https://thehackernews.com/2026/10/critical-x402-sdk-flaw-could-let.html",
-  "https://thehackernews.com/2026/10/php2shell-exploit-attempts-hit-millions.html",
-  "https://thehackernews.com/2026/10/the-ai-agent-nobody-owns-watch-expert.html",
-  "https://thehackernews.com/2026/10/arista-warns-of-critical-velocloud-sql.html",
-  "https://thehackernews.com/2026/10/emudhra-to-exit-global-ssltls-business.html",
-  "https://thehackernews.com/2026/10/threatsday-ai-secrets-leak-pingcap.html",
-  "https://thehackernews.com/2026/10/two-cvss-90-linux-ksmbd-rce-flaws.html",
-  "https://thehackernews.com/2026/10/meta-ordered-to-pay-25-billion-after.html",
-  "https://thehackernews.com/2026/10/interpol-arrests-1462-suspects-disrupts.html"
+  "https://thehackernews.com/2026/10/critical-x402-sdk-flaw-could-let.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74848",
@@ -1389,6 +1400,13 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+  "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+  "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+  "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+  "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+  "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
+  "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
   "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
   "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
   "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
@@ -1881,16 +1899,12 @@
   "https://www.bleepingcomputer.com/news/security/gitlab-warns-of-new-max-severity-code-execution-vulnerability/",
   "https://www.bleepingcomputer.com/news/security/authorities-disrupt-nearly-11-000-cybercrime-networks-in-africa/",
   "https://www.bleepingcomputer.com/news/google/google-chrome-adds-gemini-powered-scam-detection-warns-users-of-clickfix-attacks/",
-  "https://www.bleepingcomputer.com/news/security/japans-onamae-desktop-cloud-hacked-up-to-27-000-servers-affected/",
-  "https://www.bleepingcomputer.com/news/security/lazarus-hackers-use-post-quantum-cryptography-for-malware-delivery/",
-  "https://www.bleepingcomputer.com/news/security/cisa-hackers-chain-plex-flaws-in-plex2shell-attacks-to-breach-servers/",
-  "https://www.bleepingcomputer.com/news/security/openai-agents-disabled-safety-monitoring-one-lied-about-it/",
-  "https://www.bleepingcomputer.com/news/security/php-ships-emergency-patches-for-critical-php2shell-flaws/",
-  "https://www.bleepingcomputer.com/news/security/clickfix-has-never-been-bigger-and-ai-tools-are-its-most-convincing-lure-yet/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-powertoys-adds-cursorhide-button-lock-mouse-tools/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-didnt-actually-fix-vpn-issues-caused-by-windows-updates/"
+  "https://www.bleepingcomputer.com/news/security/japans-onamae-desktop-cloud-hacked-up-to-27-000-servers-affected/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+  "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+  "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
   "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
   "https://www.darkreading.com/cyberattacks-data-breaches/1password-breach-dangers-fake-interviews",
   "https://www.darkreading.com/mobile-security/pig-butchering-scam-mobile-malware-crypto-keychains",
