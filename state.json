@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-24",
+  "breaches-and-incidents": "2026-12-25",
   "ctf-announcements": "2026-W52",
-  "cve-alerts": "2026-12-24",
-  "hacktuality": "2026-12-24"
+  "cve-alerts": "2026-12-25",
+  "hacktuality": "2026-12-25"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -261,6 +261,12 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131534",
+  "https://databreaches.net/?p=131530",
+  "https://databreaches.net/?p=131532",
+  "https://databreaches.net/?p=131525",
+  "https://databreaches.net/?p=131522",
+  "https://databreaches.net/?p=131520",
   "https://databreaches.net/?p=131504",
   "https://databreaches.net/?p=131502",
   "https://databreaches.net/?p=131489",
@@ -883,6 +889,12 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+  "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+  "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+  "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+  "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+  "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
   "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
   "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
   "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
@@ -1376,13 +1388,7 @@
   "https://thehackernews.com/2026/10/ucreator-android-spyware-can-steal.html",
   "https://thehackernews.com/2026/10/microsoft-365-token-replay-attacks.html",
   "https://thehackernews.com/2026/10/gheist-uses-stolen-github-tokens-to.html",
-  "https://thehackernews.com/2026/10/malicious-file-in-downloads-folder.html",
-  "https://thehackernews.com/2026/10/unpatched-tailscale-ssh-flaws-could-let.html",
-  "https://thehackernews.com/2026/10/php2shell-exploitation-hits-government.html",
-  "https://thehackernews.com/2026/10/openai-ai-agents-demonstrate-vm-escapes.html",
-  "https://thehackernews.com/2026/10/brotli-decoder-flaw-behind-nodejs-rce.html",
-  "https://thehackernews.com/2026/10/leaked-litellm-master-key-let-attackers.html",
-  "https://thehackernews.com/2026/10/google-says-gmail-and-photos-data.html"
+  "https://thehackernews.com/2026/10/malicious-file-in-downloads-folder.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74848",
@@ -1410,6 +1416,8 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+  "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
   "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
   "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
@@ -1907,15 +1915,14 @@
   "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/",
   "https://www.bleepingcomputer.com/news/security/php-shares-mitigation-for-new-and-unpatched-rce-vulnerability/",
   "https://www.bleepingcomputer.com/news/security/you-gave-your-ai-agent-access-but-who-is-giving-it-orders/",
-  "https://www.bleepingcomputer.com/news/security/hpe-patches-eight-max-severity-rce-and-auth-bypass-aos-flaws/",
-  "https://www.bleepingcomputer.com/news/security/railway-warns-devs-to-rotate-secrets-after-potential-breach/",
-  "https://www.bleepingcomputer.com/news/security/capcom-confirms-data-breach-affecting-117-million-accounts/"
+  "https://www.bleepingcomputer.com/news/security/hpe-patches-eight-max-severity-rce-and-auth-bypass-aos-flaws/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
   "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
   "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
   "https://www.darkreading.com/identity-access-management-security/f5-ai-agent-intent-critical-cybersecurity-control",
   "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+  "https://www.darkreading.com/cybersecurity-operations/healthcare-new-ai-playbooks",
   "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
   "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
   "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
@@ -1960,8 +1967,8 @@
   "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
   "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
   "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
-  "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
   "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+  "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
   "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
   "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
   "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
