@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-25",
+  "breaches-and-incidents": "2026-12-26",
   "ctf-announcements": "2026-W52",
-  "cve-alerts": "2026-12-25",
-  "hacktuality": "2026-12-25"
+  "cve-alerts": "2026-12-26",
+  "hacktuality": "2026-12-26"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -261,6 +261,8 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131548",
+  "https://databreaches.net/?p=131545",
   "https://databreaches.net/?p=131534",
   "https://databreaches.net/?p=131530",
   "https://databreaches.net/?p=131532",
@@ -889,6 +891,12 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
+  "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+  "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+  "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+  "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
   "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
   "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
   "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
@@ -1382,13 +1390,7 @@
   "https://thehackernews.com/2026/10/hackers-infect-953-online-stores-with.html",
   "https://thehackernews.com/2026/10/php-issues-second-windows-security.html",
   "https://thehackernews.com/2026/10/attackers-use-microsoft-teams-it.html",
-  "https://thehackernews.com/2026/10/weekly-recap-this2shell-that2shell.html",
-  "https://thehackernews.com/2026/10/two-critical-wasmtime-flaws-could-let.html",
-  "https://thehackernews.com/2026/10/between-alerts-what-attackers-do-in.html",
-  "https://thehackernews.com/2026/10/ucreator-android-spyware-can-steal.html",
-  "https://thehackernews.com/2026/10/microsoft-365-token-replay-attacks.html",
-  "https://thehackernews.com/2026/10/gheist-uses-stolen-github-tokens-to.html",
-  "https://thehackernews.com/2026/10/malicious-file-in-downloads-folder.html"
+  "https://thehackernews.com/2026/10/weekly-recap-this2shell-that2shell.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74848",
@@ -1416,6 +1418,8 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+  "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
   "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
   "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
   "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
@@ -1913,9 +1917,7 @@
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-to-get-ai-powered-context-aware-phishing-detection/",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-january/",
   "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/",
-  "https://www.bleepingcomputer.com/news/security/php-shares-mitigation-for-new-and-unpatched-rce-vulnerability/",
-  "https://www.bleepingcomputer.com/news/security/you-gave-your-ai-agent-access-but-who-is-giving-it-orders/",
-  "https://www.bleepingcomputer.com/news/security/hpe-patches-eight-max-severity-rce-and-auth-bypass-aos-flaws/"
+  "https://www.bleepingcomputer.com/news/security/php-shares-mitigation-for-new-and-unpatched-rce-vulnerability/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
   "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
