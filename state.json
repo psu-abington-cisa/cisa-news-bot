@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-26",
+  "breaches-and-incidents": "2026-12-27",
   "ctf-announcements": "2026-W52",
-  "cve-alerts": "2026-12-26",
-  "hacktuality": "2026-12-26"
+  "cve-alerts": "2026-12-27",
+  "hacktuality": "2026-12-27"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/pentagon-turns-to-private-sector-offensive-hacking",
@@ -261,6 +261,13 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131577",
+  "https://databreaches.net/?p=131575",
+  "https://databreaches.net/?p=131581",
+  "https://databreaches.net/?p=131573",
+  "https://databreaches.net/?p=131570",
+  "https://databreaches.net/?p=131543",
+  "https://databreaches.net/?p=131550",
   "https://databreaches.net/?p=131548",
   "https://databreaches.net/?p=131545",
   "https://databreaches.net/?p=131534",
@@ -1418,6 +1425,7 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
   "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
   "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
   "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
@@ -1916,8 +1924,7 @@
   "https://www.bleepingcomputer.com/news/security/abandoned-popcorn-time-app-exposed-millions-of-device-to-rce-attacks/",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-teams-to-get-ai-powered-context-aware-phishing-detection/",
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-in-january/",
-  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/",
-  "https://www.bleepingcomputer.com/news/security/php-shares-mitigation-for-new-and-unpatched-rce-vulnerability/"
+  "https://www.bleepingcomputer.com/news/security/quest-diagnostics-confirms-data-breach-exposed-patient-records/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
   "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
