@@ -1,11 +1,14 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-28",
+  "breaches-and-incidents": "2026-12-29",
   "ctf-announcements": "2026-W53",
-  "cve-alerts": "2026-12-28",
-  "hacktuality": "2026-12-28"
+  "cve-alerts": "2026-12-29",
+  "hacktuality": "2026-12-29"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/citrix-cyberattack-breach-cloud",
+  "https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach",
+  "https://therecord.media/russia-ukraine-cyber-arrest-fsb",
   "https://therecord.media/arizona-cyberattack-university-ai",
   "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
   "https://therecord.media/cyberattack-targets-hamburg-hacker-conference",
@@ -266,6 +269,11 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131528",
+  "https://databreaches.net/?p=131623",
+  "https://databreaches.net/?p=131616",
+  "https://databreaches.net/?p=131621",
+  "https://databreaches.net/?p=131618",
   "https://databreaches.net/?p=131598",
   "https://databreaches.net/?p=131579",
   "https://databreaches.net/?p=131577",
@@ -910,6 +918,18 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+  "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+  "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+  "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+  "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+  "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+  "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+  "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+  "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+  "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+  "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+  "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
   "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
   "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
   "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
@@ -1397,19 +1417,7 @@
   "https://thehackernews.com/2026/10/hackers-target-critical-oracle-e.html",
   "https://thehackernews.com/2026/10/critical-16-year-old-uefi-flaw-can-run.html",
   "https://thehackernews.com/2026/10/wazuh-and-ai-for-enhanced-soc-workflows.html",
-  "https://thehackernews.com/2026/10/adobe-fixes-8-critical-campaign-classic.html",
-  "https://thehackernews.com/2026/10/american-organizations-under-attack.html",
-  "https://thehackernews.com/2026/10/anthropics-unreleased-ai-model-chains.html",
-  "https://thehackernews.com/2026/10/fbi-seizes-virtualine-domain-over.html",
-  "https://thehackernews.com/2026/10/japans-gmo-offers-1-million-bounty-to.html",
-  "https://thehackernews.com/2026/10/tailscale-patches-ssh-flaws-that-could.html",
-  "https://thehackernews.com/2026/10/shinyhunters-exploited-oracle.html",
-  "https://thehackernews.com/2026/10/adobe-commerce-polyshell-attacks-breach.html",
-  "https://thehackernews.com/2026/10/cyberstrikeai-uses-44-ai-agents-to.html",
-  "https://thehackernews.com/2026/10/goahead-tls-flaws-allow-revoked-client.html",
-  "https://thehackernews.com/2026/10/apple-backports-fix-for-exploited.html",
-  "https://thehackernews.com/2026/10/microsoft-authenticator-flaw-let.html",
-  "https://thehackernews.com/2026/10/keystone-to-destroy-18835-hardware.html"
+  "https://thehackernews.com/2026/10/adobe-fixes-8-critical-campaign-classic.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74848",
@@ -1437,6 +1445,11 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+  "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+  "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+  "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+  "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
   "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
   "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
   "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
@@ -1931,14 +1944,10 @@
   "https://www.bleepingcomputer.com/news/security/energy-giant-engie-discloses-data-breach-affecting-customers/",
   "https://www.bleepingcomputer.com/news/security/cisa-confirms-php2shell-vulnerabilities-now-exploited-in-attacks/",
   "https://www.bleepingcomputer.com/news/security/university-of-copenhagen-data-breach-exposes-data-of-525-000-people/",
-  "https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records/",
-  "https://www.bleepingcomputer.com/news/artificial-intelligence/openai-launches-gpt-61-terra-with-3x-faster-ai-agents-50-percent-lower-pricing/",
-  "https://www.bleepingcomputer.com/news/security/dreamhost-forces-email-ftp-sftp-password-resets-in-ongoing-incident/",
-  "https://www.bleepingcomputer.com/news/security/critical-http2shell-brotli-vulnerability-triggers-emergency-patches/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-net-patches-for-critical-brotli-flaw/",
-  "https://www.bleepingcomputer.com/news/security/when-an-ai-agent-is-the-incident-the-identity-record-is-the-evidence/"
+  "https://www.bleepingcomputer.com/news/security/former-pentester-used-artex-ai-to-steal-82-million-data-records/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/cyber-risk/tour-of-hacktivism-united-states",
   "https://www.darkreading.com/threat-intelligence/cyber-crystal-ball-2026-expectation",
   "https://www.darkreading.com/cybersecurity-operations/boring-cybersecurity-basics-still-do-heavy-lifting",
   "https://www.darkreading.com/cyber-risk/ai-finds-flaws-insurers-debate-breach-risk",
@@ -1987,8 +1996,8 @@
   "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
   "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
   "https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses",
-  "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
   "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
+  "https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation",
   "https://www.darkreading.com/cyberattacks-data-breaches/fortra-confirms-cobalt-strike-disruption-cyberattack",
   "https://www.darkreading.com/cyberattacks-data-breaches/dolos-ai-attack-malicious-instructions-images",
   "https://www.darkreading.com/vulnerabilities-threats/linux-bug-sandbox-escape-claude-cowork",
