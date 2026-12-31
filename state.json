@@ -1,11 +1,16 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-30",
+  "breaches-and-incidents": "2026-12-31",
   "ctf-announcements": "2026-W53",
-  "cve-alerts": "2026-12-30",
-  "hacktuality": "2026-12-30"
+  "cve-alerts": "2026-12-31",
+  "hacktuality": "2026-12-31"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
+  "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
+  "https://therecord.media/france-cyberattacks-website-offline",
+  "https://therecord.media/spain-football-rfef-cyberattack",
+  "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+  "https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades",
   "https://therecord.media/slovakia-cyberattack-government-office",
   "https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan",
   "https://therecord.media/wyoming-state-government-cyberattacks",
@@ -274,6 +279,7 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131649",
   "https://databreaches.net/?p=131646",
   "https://databreaches.net/?p=131644",
   "https://databreaches.net/?p=131642",
@@ -939,6 +945,13 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+  "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+  "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+  "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+  "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+  "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+  "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
   "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
   "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
   "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
@@ -1431,14 +1444,7 @@
   "https://thehackernews.com/2026/10/fake-chatgpt-and-claude-apps-abuse.html",
   "https://thehackernews.com/2026/10/googles-gemini-4-carbon-leads.html",
   "https://thehackernews.com/2026/08/learn-how-to-build-security-operations.html",
-  "https://thehackernews.com/2026/10/telegram-android-flaw-lets-attackers.html",
-  "https://thehackernews.com/2026/10/the-rise-of-threat-operator-how-ai-will.html",
-  "https://thehackernews.com/2026/10/26400-valid-cloud-and-ai-credentials.html",
-  "https://thehackernews.com/2026/10/cisco-patches-actively-exploited-asa.html",
-  "https://thehackernews.com/2026/10/github-launches-npm-firewall-to-block.html",
-  "https://thehackernews.com/2026/10/attacker-tried-to-exploit-alpine-linuxs.html",
-  "https://thehackernews.com/2026/10/hackers-exploited-cisco-sd-wan-flaw-to.html",
-  "https://thehackernews.com/2026/10/china-linked-hackers-exploited-vmware.html"
+  "https://thehackernews.com/2026/10/telegram-android-flaw-lets-attackers.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74875",
@@ -1467,6 +1473,9 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+  "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+  "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
   "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
   "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
   "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
@@ -1963,12 +1972,11 @@
   "https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-entra-id-admins-to-migrate-users-to-passkeys/",
   "https://www.bleepingcomputer.com/news/security/infratrust-report-warns-of-exploited-flaws-in-critical-network-infrastructure/",
   "https://www.bleepingcomputer.com/news/security/even-after-php2shell-blast-radius-matters-more-than-a-cvss-score/",
-  "https://www.bleepingcomputer.com/news/security/hackers-now-scanning-systems-for-recently-patched-oracle-flaw/",
-  "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-now-exploiting-critical-node2shell-flaw/",
-  "https://www.bleepingcomputer.com/news/security/nefilim-and-hive-ransomware-affiliate-gets-70-months-in-prison/",
-  "https://www.bleepingcomputer.com/news/security/japans-gmo-urges-customers-to-shut-down-pcs-amid-ransomware-threat/"
+  "https://www.bleepingcomputer.com/news/security/hackers-now-scanning-systems-for-recently-patched-oracle-flaw/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
+  "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
+  "https://www.darkreading.com/cybersecurity-operations/good-news-cybersecurity-bright-spots-2026",
   "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
   "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
   "https://www.darkreading.com/cybersecurity-operations/ai-adoption-risks-corrected-act-now",
@@ -2016,9 +2024,9 @@
   "https://www.darkreading.com/cyberattacks-data-breaches/shai-hulud-returns-targeting-ai-agents",
   "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
   "https://www.darkreading.com/vulnerabilities-threats/nemesiis-exploitation-surges-attackers-asp-net-keys",
+  "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
   "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
   "https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games",
-  "https://www.darkreading.com/events/virtual-event-know-your-attack-surface-getting-ahead-of-cyber-threats",
   "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
   "https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk",
   "https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another",
