@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2026-12-31",
+  "breaches-and-incidents": "2027-01-01",
   "ctf-announcements": "2026-W53",
-  "cve-alerts": "2026-12-31",
-  "hacktuality": "2026-12-31"
+  "cve-alerts": "2027-01-01",
+  "hacktuality": "2027-01-01"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
@@ -279,6 +279,11 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131651",
+  "https://databreaches.net/?p=131600",
+  "https://databreaches.net/?p=131640",
+  "https://databreaches.net/?p=131656",
+  "https://databreaches.net/?p=131652",
   "https://databreaches.net/?p=131649",
   "https://databreaches.net/?p=131646",
   "https://databreaches.net/?p=131644",
@@ -704,6 +709,7 @@
   "https://ctftime.org/event/3458"
  ],
  "cve-alerts|https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json": [
+  "CVE-2026-160777",
   "CVE-2026-107105",
   "CVE-2026-149566",
   "CVE-2026-13403",
@@ -945,6 +951,14 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+  "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+  "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+  "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+  "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+  "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+  "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+  "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
   "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
   "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
   "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
@@ -1436,15 +1450,7 @@
   "https://thehackernews.com/2026/10/why-urgent-security-fixes-arent-fixed.html",
   "https://thehackernews.com/2026/10/syrian-hacker-behind-fake-tweet-that.html",
   "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html",
-  "https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html",
-  "https://thehackernews.com/2026/10/cisa-adds-actively-exploited-gitlab-rce.html",
-  "https://thehackernews.com/2026/10/binance-suffers-security-breach.html",
-  "https://thehackernews.com/2026/10/threatsday-critical-firewall-flaws.html",
-  "https://thehackernews.com/2026/10/linux-kernel-tcp-flaw-with-98-cvss.html",
-  "https://thehackernews.com/2026/10/fake-chatgpt-and-claude-apps-abuse.html",
-  "https://thehackernews.com/2026/10/googles-gemini-4-carbon-leads.html",
-  "https://thehackernews.com/2026/08/learn-how-to-build-security-operations.html",
-  "https://thehackernews.com/2026/10/telegram-android-flaw-lets-attackers.html"
+  "https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74875",
@@ -1473,6 +1479,10 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+  "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+  "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+  "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
   "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
   "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
   "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
@@ -1968,11 +1978,7 @@
   "https://www.bleepingcomputer.com/news/security/police-seize-virtualine-bulletproof-service-tied-to-ransowmare-cybercrime/",
   "https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/",
   "https://www.bleepingcomputer.com/news/security/sony-isp-subsidiary-data-breach-exposes-25-million-customer-records/",
-  "https://www.bleepingcomputer.com/news/security/volt-typhoon-hides-zero-day-attacks-using-silent-train-framework/",
-  "https://www.bleepingcomputer.com/news/microsoft/microsoft-reminds-entra-id-admins-to-migrate-users-to-passkeys/",
-  "https://www.bleepingcomputer.com/news/security/infratrust-report-warns-of-exploited-flaws-in-critical-network-infrastructure/",
-  "https://www.bleepingcomputer.com/news/security/even-after-php2shell-blast-radius-matters-more-than-a-cvss-score/",
-  "https://www.bleepingcomputer.com/news/security/hackers-now-scanning-systems-for-recently-patched-oracle-flaw/"
+  "https://www.bleepingcomputer.com/news/security/volt-typhoon-hides-zero-day-attacks-using-silent-train-framework/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
   "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
