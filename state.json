@@ -1,9 +1,9 @@
 {
  "_digests": {
-  "breaches-and-incidents": "2027-01-01",
+  "breaches-and-incidents": "2027-01-02",
   "ctf-announcements": "2026-W53",
-  "cve-alerts": "2027-01-01",
-  "hacktuality": "2027-01-01"
+  "cve-alerts": "2027-01-02",
+  "hacktuality": "2027-01-02"
  },
  "breaches-and-incidents|https://therecord.media/feed": [
   "https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom",
@@ -279,6 +279,7 @@
   "https://therecord.media/north-korea-hackers-russia-ukraine"
  ],
  "breaches-and-incidents|https://www.databreaches.net/feed/": [
+  "https://databreaches.net/?p=131684",
   "https://databreaches.net/?p=131651",
   "https://databreaches.net/?p=131600",
   "https://databreaches.net/?p=131640",
@@ -951,6 +952,10 @@
   "CVE-2026-25089"
  ],
  "hacktuality|https://feeds.feedburner.com/TheHackersNews": [
+  "https://thehackernews.com/2027/01/alby-confirms-bitcoin-theft-from-cloud.html",
+  "https://thehackernews.com/2027/01/hackers-harvest-23900-whatsapp-business.html",
+  "https://thehackernews.com/2027/01/hackers-breach-almalinux-bug-tracker.html",
+  "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
   "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
   "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
   "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
@@ -1446,11 +1451,7 @@
   "https://thehackernews.com/2026/10/chinese-hackers-use-ai-powered-artex-to.html",
   "https://thehackernews.com/2026/10/teamviewer-flaw-lets-remote-computers.html",
   "https://thehackernews.com/2026/10/wordpress-rce-flaw-draws-nearly-63000.html",
-  "https://thehackernews.com/2026/10/trezor-warns-of-suspected-hardware.html",
-  "https://thehackernews.com/2026/10/why-urgent-security-fixes-arent-fixed.html",
-  "https://thehackernews.com/2026/10/syrian-hacker-behind-fake-tweet-that.html",
-  "https://thehackernews.com/2026/10/official-claude-code-vs-code-extension.html",
-  "https://thehackernews.com/2026/10/hackers-actively-exploit-highly.html"
+  "https://thehackernews.com/2026/10/trezor-warns-of-suspected-hardware.html"
  ],
  "hacktuality|https://krebsonsecurity.com/feed/": [
   "https://krebsonsecurity.com/?p=74875",
@@ -1479,6 +1480,7 @@
   "https://krebsonsecurity.com/?p=73635"
  ],
  "hacktuality|https://www.bleepingcomputer.com/feed/": [
+  "https://www.bleepingcomputer.com/news/security/the-biggest-cybersecurity-and-cyberattack-stories-of-2026/",
   "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
   "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
   "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
@@ -1977,8 +1979,7 @@
   "https://www.bleepingcomputer.com/news/security/cisco-warns-of-firewall-zero-day-exploited-to-crash-ssl-vpn-devices/",
   "https://www.bleepingcomputer.com/news/security/police-seize-virtualine-bulletproof-service-tied-to-ransowmare-cybercrime/",
   "https://www.bleepingcomputer.com/news/security/discord-to-let-search-engines-index-public-server-messages/",
-  "https://www.bleepingcomputer.com/news/security/sony-isp-subsidiary-data-breach-exposes-25-million-customer-records/",
-  "https://www.bleepingcomputer.com/news/security/volt-typhoon-hides-zero-day-attacks-using-silent-train-framework/"
+  "https://www.bleepingcomputer.com/news/security/sony-isp-subsidiary-data-breach-exposes-25-million-customer-records/"
  ],
  "hacktuality|https://www.darkreading.com/rss.xml": [
   "https://www.darkreading.com/cybersecurity-operations/quote-to-cash-system-worst-place-learn-agentic-ai-security",
